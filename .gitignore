@@ -1,0 +1,23 @@
+# virtual env
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# mlflow
+mlruns/
+
+# datasets
+data/
+
+# vscode
+.vscode/
+
+# env
+.env
+
+# models
+*.pkl
+*.joblib
+*.pth

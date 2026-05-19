@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">Movie Recommendation System</p>
+                <h1>Movie Recommender</h1>
+                <p class="subtitle">
+                    Busca una pelicula y recibe recomendaciones similares usando TF-IDF,
+                    generos y similitud coseno.
+                </p>
+            </div>
+        </section>
+
+        <section class="search-panel" aria-label="Buscador de recomendaciones">
+            <label for="movieInput">Nombre de pelicula</label>
+            <div class="search-row">
+                <input
+                    id="movieInput"
+                    type="text"
+                    placeholder="Ejemplo: Batman, Toy Story, Matrix"
+                    autocomplete="off"
+                >
+                <button id="recommendButton">Recomendar</button>
+            </div>
+            <p id="statusText" class="status">Escribe una pelicula para empezar.</p>
+        </section>
+
+        <section class="results-section">
+            <div class="section-header">
+                <h2>Recomendaciones</h2>
+                <span id="matchedMovie"></span>
+            </div>
+            <div id="results" class="results-grid"></div>
+        </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
